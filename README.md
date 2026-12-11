@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mikael-morales-b471762b"><img src="https://img.shields.io/badge/LinkedIn-Mikael%20Morales-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://guiaris.com.br"><img src="https://img.shields.io/badge/Guiaris%20Saúde-guiaris.com.br-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do Guiaris Saúde"></a>
+  <a href="https://courocerto.com.br"><img src="https://img.shields.io/badge/CouroCerto-courocerto.com.br-8B5A2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site do CouroCerto"></a>
 </p>
 
 ---
@@ -61,6 +62,13 @@ Plataforma SaaS de gestão para clínicas médicas, reunindo agenda, prontuário
 
 - 📁 Vitrine do projeto: [github.com/mmikaelmorales/Guiaris-Saude](https://github.com/mmikaelmorales/Guiaris-Saude)
 - 🌐 Site: [guiaris.com.br](https://guiaris.com.br)
+
+### 🚗 [CouroCerto](https://github.com/mmikaelmorales/CouroCerto-SaaS)
+
+Sistema SaaS de orçamentos para tapeçarias e lojas de bancos de couro automotivos, com prévia dos bancos, link de aprovação do cliente, agenda, estoque e painel do dono.
+
+- 📁 Vitrine do projeto: [github.com/mmikaelmorales/CouroCerto-SaaS](https://github.com/mmikaelmorales/CouroCerto-SaaS)
+- 🌐 Site: [courocerto.com.br](https://courocerto.com.br)
 
 ### 📊 [Portfólio Power BI](https://github.com/mmikaelmorales/PowerBI-Portfolio)
 
